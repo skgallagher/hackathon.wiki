@@ -1,1 +1,1 @@
-To see the finished product, go to stat.cmu.edu:3838/sgallagh/spewview .
+To see the finished product, go to [stat.cmu.edu:3838/sgallagh/spewview](stat.cmu.edu:3838/sgallagh/spewview).
